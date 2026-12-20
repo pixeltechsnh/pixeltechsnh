@@ -13,10 +13,10 @@
     <a href="https://pixeltech-snh.vercel.app" target="_blank">
       <img src="https://img.shields.io/badge/Website-pixeltech--snh.vercel.app-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Website" />
     </a>
-    <a href="<your-company-linkedin-url>" target="_blank">
+    <a href="https://www.linkedin.com/in/pixeltech-snh-9216b8418" target="_blank">
       <img src="https://img.shields.io/badge/LinkedIn-PixelTechSNH-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
-    <a href="mailto:<your-company-email>">
+    <a href="mailto:pixeltechsnh@gmail.com">
       <img src="https://img.shields.io/badge/Contact-Get_in_Touch-06B6D4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
     </a>
   </p>
@@ -24,11 +24,11 @@
 
 ---
 
-### 💡 About PixelTechSNH
+### About PixelTechSNH
 
 **PixelTechSNH** is a software development studio focused on turning ideas into fast, reliable, and visually refined digital products. We combine clean engineering with minimalist UI/UX design to build production-ready software for startups, businesses, and everyday users.
 
-### 🚀 What We Build
+### What We Build
 
 - **Mobile Applications:** Cross-platform Android & iOS apps engineered with Flutter and Firebase.
 - **Web Platforms & Websites:** Responsive, high-performance websites, SaaS tools, and custom web applications.
@@ -38,7 +38,7 @@
 
 ---
 
-### 📱 Our Products
+### Our Products
 
 | Product | Overview | Platform |
 | :--- | :--- | :--- |
@@ -48,7 +48,7 @@
 
 ---
 
-### 🛠️ Core Tech Stack
+### Core Tech Stack
 
 **Mobile & Frontend**
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
@@ -67,13 +67,13 @@
 
 ---
 
-### 🤝 Work With Us
+### Work With Us
 
 Have a product idea, need a custom web or mobile application, or want to collaborate?
 
-- 🌐 **Website:** [pixeltech-snh.vercel.app](https://pixeltech-snh.vercel.app)
-- 💼 **LinkedIn:** [PixelTechSNH](https://www.linkedin.com/in/pixeltech-snh-9216b8418/)
-- 📧 **Email:** `pixeltechsnh@gmail.com`
+- **Website:** [pixeltech-snh.vercel.app](https://pixeltech-snh.vercel.app)
+- **LinkedIn:** [PixelTechSNH](https://www.linkedin.com/in/pixeltech-snh-9216b8418/)
+- **Email:** `pixeltechsnh@gmail.com`
 
 <div align="center">
   <sub>© 2026 PixelTechSNH. Built with precision.</sub>
