@@ -72,8 +72,8 @@
 Have a product idea, need a custom web or mobile application, or want to collaborate?
 
 - 🌐 **Website:** [pixeltech-snh.vercel.app](https://pixeltech-snh.vercel.app)
-- 💼 **LinkedIn:** [PixelTechSNH](<your-company-linkedin-url>)
-- 📧 **Email:** `<your-company-email>`
+- 💼 **LinkedIn:** [PixelTechSNH]([<your-company-linkedin-url>](https://www.linkedin.com/in/pixeltech-snh-9216b8418/))
+- 📧 **Email:** `pixeltechsnh@gmail.com`
 
 <div align="center">
   <sub>© 2026 PixelTechSNH. Built with precision.</sub>
